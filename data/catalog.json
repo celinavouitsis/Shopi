@@ -1,0 +1,184 @@
+[
+  {
+    "id": "pink-motion-tee",
+    "name": "Pink Motion Active Tee",
+    "category": "apparel",
+    "type": "t-shirt",
+    "price": 38,
+    "currency": "USD",
+    "image": "/catalog/pink-motion-tee.svg",
+    "colors": ["rose", "blush"],
+    "audience": ["women"],
+    "style": ["sport", "running", "training", "feminine"],
+    "materials": ["polyester", "spandex"],
+    "features": [
+      "moisture wicking fabric",
+      "lightweight stretch",
+      "sculpted sleeve fit",
+      "quick dry finish"
+    ],
+    "useCases": ["sports", "running", "gym", "weekend workouts"],
+    "keywords": ["athletic shirt", "workout tee", "women's sports top"]
+  },
+  {
+    "id": "butter-studio-tank",
+    "name": "Butter Yellow Studio Tank",
+    "category": "apparel",
+    "type": "tank top",
+    "price": 34,
+    "currency": "USD",
+    "image": "/catalog/butter-studio-tank.svg",
+    "colors": ["butter yellow", "cream"],
+    "audience": ["women"],
+    "style": ["sport", "studio", "yoga", "breathable"],
+    "materials": ["recycled polyester"],
+    "features": [
+      "laser-cut ventilation",
+      "soft hand feel",
+      "graceful drape"
+    ],
+    "useCases": ["sports", "yoga", "pilates", "summer training"],
+    "keywords": ["training tank", "activewear top", "studio tank"]
+  },
+  {
+    "id": "cloud-hoodie",
+    "name": "Cloud Lounge Hoodie",
+    "category": "apparel",
+    "type": "hoodie",
+    "price": 64,
+    "currency": "USD",
+    "image": "/catalog/cloud-hoodie.svg",
+    "colors": ["dusty rose", "cream"],
+    "audience": ["women"],
+    "style": ["casual", "layering", "lounge"],
+    "materials": ["organic cotton", "fleece"],
+    "features": [
+      "brushed interior",
+      "relaxed silhouette",
+      "kangaroo pocket"
+    ],
+    "useCases": ["casual wear", "travel", "weekends", "cool evenings"],
+    "keywords": ["sweatshirt", "cozy hoodie", "lounge layer"]
+  },
+  {
+    "id": "biker-short",
+    "name": "5 Inch Biker Shorts",
+    "category": "apparel",
+    "type": "biker shorts",
+    "price": 42,
+    "currency": "USD",
+    "image": "/catalog/biker-short.svg",
+    "colors": ["sage", "light green"],
+    "audience": ["women"],
+    "style": ["sport", "training", "performance"],
+    "materials": ["nylon", "elastane"],
+    "features": [
+      "side phone pocket",
+      "four-way stretch",
+      "contouring waistband"
+    ],
+    "useCases": ["sports", "gym", "lifting", "HIIT"],
+    "keywords": ["workout shorts", "biker shorts", "athletic bottoms"]
+  },
+  {
+    "id": "ballet-sneaker",
+    "name": "Ballet Sneaker",
+    "category": "footwear",
+    "type": "sneakers",
+    "price": 89,
+    "currency": "USD",
+    "image": "/catalog/ballet-sneaker.svg",
+    "colors": ["rose quartz", "white", "mauve"],
+    "audience": ["women"],
+    "style": ["sport", "running", "casual", "lightweight"],
+    "materials": ["engineered knit", "rubber"],
+    "features": [
+      "responsive foam midsole",
+      "breathable knit upper",
+      "flex grooves"
+    ],
+    "useCases": ["running", "walking", "travel", "everyday wear"],
+    "keywords": ["running shoes", "women's sneakers", "light shoes"]
+  },
+  {
+    "id": "trench-coat",
+    "name": "Structured Light Trench",
+    "category": "outerwear",
+    "type": "coat",
+    "price": 118,
+    "currency": "USD",
+    "image": "/catalog/trench-coat.svg",
+    "colors": ["soft blush", "stone"],
+    "audience": ["women"],
+    "style": ["city", "polished", "layering"],
+    "materials": ["cotton blend"],
+    "features": [
+      "lightweight drape",
+      "tie waist",
+      "soft lining"
+    ],
+    "useCases": ["commuting", "travel", "brunch", "spring layering"],
+    "keywords": ["trench", "light coat", "spring outerwear"]
+  },
+  {
+    "id": "quilt-tote",
+    "name": "Celina Quilted Tote",
+    "category": "accessories",
+    "type": "tote bag",
+    "price": 72,
+    "currency": "USD",
+    "image": "/catalog/quilt-tote.svg",
+    "colors": ["rosewood", "cream"],
+    "audience": ["women"],
+    "style": ["utility", "city", "travel"],
+    "materials": ["quilted nylon", "vegan leather"],
+    "features": [
+      "laptop sleeve",
+      "bottle pocket",
+      "zip top closure"
+    ],
+    "useCases": ["commuting", "travel", "office", "weekend trips"],
+    "keywords": ["quilted tote", "carryall", "work bag"]
+  },
+  {
+    "id": "gold-bottle",
+    "name": "Gold Shimmer Bottle",
+    "category": "accessories",
+    "type": "water bottle",
+    "price": 26,
+    "currency": "USD",
+    "image": "/catalog/gold-bottle.svg",
+    "colors": ["gold glitter", "champagne"],
+    "audience": ["women"],
+    "style": ["sport", "lifestyle", "minimal"],
+    "materials": ["stainless steel"],
+    "features": [
+      "double wall insulation",
+      "leakproof cap",
+      "soft-touch grip"
+    ],
+    "useCases": ["gym", "sports", "office", "travel"],
+    "keywords": ["flask", "insulated bottle", "cute water bottle"]
+  },
+
+    {
+    "id": "yoga-pack",
+    "name": "On-The-Go Yoga Backpack",
+    "category": "accessories",
+    "type": "backpack",
+    "price": 31,
+    "currency": "USD",
+    "image": "/catalog/yoga-pack.svg",
+    "colors": ["coral", "orange"],
+    "audience": ["women"],
+    "style": ["sport", "lifestyle", "minimal", "yoga"],
+    "materials": ["waterproof nylon"],
+    "features": [
+      "waterproof",
+      "built-in yoga mat clip",
+      "lightweight"
+    ],
+    "useCases": ["gym", "sports", "office", "travel"],
+    "keywords": ["backpack", "bag", "yoga mat"]
+  }
+]

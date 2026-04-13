@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopi Women's Boutique Agent</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Women's Boutique AI</p>
+          <h1>Shopi</h1>
+          <h2>For shopping chats, recommendations and visual search.</h2>
+          <p class="hero-text">
+            Ask broad questions, request curated products from the boutique catalog
+            or upload an image and let Shopi find the closest matching pieces.
+          </p>
+          <div class="quick-actions" id="quick-actions"></div>
+        </div>
+        <aside class="catalog-panel">
+          <div class="catalog-header">
+            <p>Our Catalog</p>
+            <span id="catalog-count">0 items</span>
+          </div>
+          <div class="catalog-grid" id="catalog-grid"></div>
+        </aside>
+      </header>
+
+      <main class="workspace">
+        <section class="chat-panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-label">Agent Console</p>
+              <h2>Ask Shopi</h2>
+            </div>
+            <span class="status-pill" id="agent-status">Ready</span>
+          </div>
+
+          <div class="conversation" id="conversation"></div>
+
+          <form class="composer" id="composer">
+            <label class="upload-card" for="image-input">
+              <input id="image-input" type="file" accept="image/*" hidden />
+              <span>Upload reference image</span>
+              <small>PNG, JPG, WEBP</small>
+            </label>
+
+            <div class="preview hidden" id="image-preview-wrap">
+              <img id="image-preview" alt="Upload preview" />
+              <button type="button" class="ghost-button" id="clear-image">Remove</button>
+            </div>
+
+            <textarea
+              id="message-input"
+              rows="4"
+              placeholder="Ask anything, for example: Recommend a cute workout top for Pilates."
+            ></textarea>
+
+            <div class="composer-actions">
+              <p class="helper-text">
+                Shopi only recommends products from the local boutique catalog.
+              </p>
+              <button class="send-button" type="submit">Send</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="results-panel">
+          <div class="panel-header">
+            <div>
+              <p class="panel-label">Matches</p>
+              <h2>Boutique Picks</h2>
+            </div>
+          </div>
+          <div class="product-results" id="product-results">
+            <div class="empty-state">
+              <p>No recommendations yet.</p>
+              <small>Start a conversation or upload an image to search the boutique catalog.</small>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <template id="message-template">
+      <article class="message">
+        <div class="message-role"></div>
+        <div class="message-bubble">
+          <img class="message-image hidden" alt="Uploaded reference" />
+          <div class="message-text"></div>
+        </div>
+      </article>
+    </template>
+
+    <template id="product-template">
+      <article class="product-card">
+        <img class="product-image" alt="" />
+        <div class="product-body">
+          <div class="product-meta">
+            <p class="product-type"></p>
+            <p class="product-price"></p>
+          </div>
+          <h3 class="product-name"></h3>
+          <p class="product-use"></p>
+          <div class="product-tags"></div>
+        </div>
+      </article>
+    </template>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

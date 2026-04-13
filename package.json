@@ -1,0 +1,13 @@
+{
+  "name": "commerce-ai-agent",
+  "version": "1.0.0",
+  "description": "Multimodal commerce assistant with chat, text recommendations, and image-based catalog search.",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
